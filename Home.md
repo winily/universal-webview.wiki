@@ -1,4 +1,4 @@
-要了解如何使用该库，请参阅 [教程](https://github.com/winily/universal-webview/wiki/Tutorial-CH)
+要了解如何使用该库，请参阅 [教程](https://github.com/winily/universal-webview/wiki/Tutorial-CN)
 
 To learn how to use the library, see the [Tutorial](https://github.com/winily/universal-webview/wiki/Tutorial)
 
